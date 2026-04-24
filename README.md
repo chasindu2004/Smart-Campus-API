@@ -75,7 +75,7 @@ Smart-Campus/
 ### Steps
 
 1. **Clone the project**
-   `https://github.com/chasindu2004/Smart-Campus.git`
+   `https://github.com/chasindu2004/Smart-Campus-API.git`
 
 2. **Clean and Build**:
    Right-click the project → `Clean and Build`  
